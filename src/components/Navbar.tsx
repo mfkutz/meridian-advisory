@@ -16,10 +16,10 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 border-b transition-all duration-500 ${
         scrolled
-          ? 'bg-surface-900/95 backdrop-blur-md border-b border-white/5'
-          : 'bg-transparent'
+          ? 'bg-surface-900/95 backdrop-blur-md border-white/5'
+          : 'bg-transparent border-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 h-18 py-5 flex items-center justify-between">
